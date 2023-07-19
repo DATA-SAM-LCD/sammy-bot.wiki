@@ -1,1 +1,0 @@
-En esta página iremos agregando puntos claves de lo que fuimos conversando en las meets por Discord para que todos tengan el contexto
